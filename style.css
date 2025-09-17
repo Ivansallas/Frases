@@ -1,0 +1,120 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+Marchen&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Alike+Angular&family=Noto+Sans+Marchen&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+body {
+  background: linear-gradient(180deg, #ffffff, #04a172);
+  color: #fff;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+/* Cabeçalho com logo e títulos na mesma linha */
+.header-text {
+    display: flex;
+    align-items: center;     /* alinha logo e textos no meio da linha */
+    justify-content: center; /* centraliza todo o bloco */
+    gap: 20px;               /* espaço entre logo e textos */
+    margin-top: 20px;
+    flex-wrap: wrap;         /* quebra em telas menores */
+}
+
+.logo {
+    max-width: 80px;
+    height: auto;
+}
+
+.header-text .titles {
+    display: flex;
+    flex-direction: column;  /* coloca h1 em cima do h2 */
+    align-items: center;     /* centraliza textos */
+}
+
+.header-text h1 {
+    color: black;
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+}
+
+.header-text h2 {
+    color: #04a172;
+    font-family: 'Alike Angular', sans-serif;
+    margin-top: 70px; 
+    margin-left: -350px;
+}
+
+
+/* Conteúdo */
+.content-text {
+  color: black;
+  text-align: justify;
+  font-family: "Roboto", sans-serif;
+  margin: 20px 50px;
+  line-height: 1.6;
+}
+
+/* Carrossel */
+.carousel {
+  position: relative;
+  width: 90%; /* ocupa 90% da tela em dispositivos menores */
+  max-width: 900px; /* não ultrapassa 900px */
+  margin: 40px auto;
+  overflow: hidden;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+}
+
+.slides {
+  display: flex;
+  transition: transform 0.6s ease-in-out;
+}
+
+.slides img {
+  width: 100%; /* imagem ocupa toda a largura do slide */
+  height: 600px; /* altura fixa (ajuste como quiser) */
+  object-fit: contain; /* mantém proporção e corta o excesso */
+  flex-shrink: 0;
+  border-radius: 14px;
+}
+
+/* Indicadores do carrossel */
+.indicators {
+  position: absolute;
+  bottom: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 8px;
+}
+
+.indicators button {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(255, 255, 255, 0.6);
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.indicators button.active {
+  background: #0078d7;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .header-text h1 {
+    font-size: 1.5rem;
+  }
+
+  .header-text h2 {
+    font-size: 1.2rem;
+    margin-left: 0; /* remove deslocamento para telas pequenas */
+  }
+
+  .carousel img {
+    max-width: 90%; /* imagens encolhem em telas pequenas */
+  }
+  .logo {
+    max-width: 80px;
+  }
+}
