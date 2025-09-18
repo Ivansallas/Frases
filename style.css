@@ -2,7 +2,7 @@
 @import url("https://fonts.googleapis.com/css2?family=Alike+Angular&family=Noto+Sans+Marchen&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
 
 body {
-  background: linear-gradient(180deg, #ffffff, #04a172);
+  background: linear-gradient(180deg, #ffffff, #04a172, #ffffff);
   color: #fff;
   margin: 0;
   padding: 0;
@@ -41,12 +41,29 @@ body {
     margin-top: 70px; 
     margin-left: -350px;
 }
+.carousel-item{
 
-
+    color: black;
+    font-weight: bold;
+    text-align: center;
+    font-family: "Roboto", sans-serif;
+    margin: 20px 50px;
+    line-height: 1.6;
+    font-size: 1.2rem;
+}
+.footer-text{
+    color: black;
+    text-align: center;
+    font-family: "Roboto", sans-serif;
+    margin: 20px 50px;
+    line-height: 1.6;
+    font-size: 1.2rem;
+}
 /* Conteúdo */
 .content-text {
+  font-size: 20px;
   color: black;
-  text-align: justify;
+  text-align: center;
   font-family: "Roboto", sans-serif;
   margin: 20px 50px;
   line-height: 1.6;
